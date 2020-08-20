@@ -1,4 +1,4 @@
-## 3.1 Goal: As an admin I want to edit the settings of a game
+## 3.1 As an admin I want to edit the settings of a game
 
     1.  Input a password
 

@@ -57,3 +57,18 @@
     8.  Admin taps start game (or end game if want to cancel creation)
 
     9.  Observe navigation to playing screen
+
+
+## 4.  As a player I want to Find and join a game.
+
+1.  (Context = signed in user, on lobby screen) 
+
+2.  Observe (if any) created games
+
+3.  User tap on created game 
+
+4.  Observe prompt to input password
+
+1.  If password wrong: observe password error + return to lobby screen
+
+6.  Observe navigation to waiting screen

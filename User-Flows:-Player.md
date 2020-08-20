@@ -61,14 +61,14 @@
 
 ## 4.  As a player I want to Find and join a game.
 
-1.  (Context = signed in user, on lobby screen) 
+    1.  (Context = signed in user, on lobby screen) 
 
-2.  Observe (if any) created games
+    2.  Observe (if any) created games
 
-3.  User tap on created game 
+    3.  User tap on created game 
 
-4.  Observe prompt to input password
+    4.  Observe prompt to input password
 
-1.  If password wrong: observe password error + return to lobby screen
+        -  If password wrong: observe password error + return to lobby screen
 
-6.  Observe navigation to waiting screen
+    5.  Observe navigation to waiting screen

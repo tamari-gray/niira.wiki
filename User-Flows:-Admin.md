@@ -9,7 +9,7 @@
     4.  Countdown timer length
 
 
-5.  As an admin i want to start the game
+## 5.  As an admin i want to start the game
 
    1.  Observe players joining game
 

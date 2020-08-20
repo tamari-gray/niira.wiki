@@ -11,12 +11,12 @@
 
 ## 5.  As an admin i want to start the game
 
-   1.  Observe players joining game
+    1.  Observe players joining game
 
-   2.  When more than 1 player has joined => Observe start game button
+    2.  When more than 1 player has joined => Observe start game button
 
-   3.  Select player to be tagger
+    3.  Select player to be tagger
 
-   4.  Admin tap start game button
+    4.  Admin tap start game button
 
-   5.  ALL PLAYERS observe navigation to gameInit screen
+    5.  ALL PLAYERS observe navigation to gameInit screen
